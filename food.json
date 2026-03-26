@@ -1,0 +1,93 @@
+[
+	{
+		"id": "1",
+		"type": "Cake",
+		"name": "Donut",
+		"ppu": 0.55,
+		"batter":
+
+					[
+						{ "id": "1001", "type": "Regular" , "price": 0 },
+						{ "id": "1002", "type": "Chocolate" , "price": 0.2 },
+						{ "id": "1003", "type": "Blueberry" , "price": 0.2 },
+						{ "id": "1004", "type": "Devil's Food" , "price": 0.2 }
+					]
+			,
+		"topping":
+			[
+				{ "id": "5001", "type": "None" , "price": 0 },
+				{ "id": "5002", "type": "Glazed" , "price": 0.7 },
+				{ "id": "5003", "type": "Sugar" , "price": 0.8 },
+				{ "id": "5004", "type": "Powdered Sugar" , "price": 0.9 },
+				{ "id": "5005", "type": "Chocolate with Sprinkles" , "price": 1.2 },
+				{ "id": "5006", "type": "Chocolate" , "price": 1.0 },
+				{ "id": "5007", "type": "Maple" , "price": 1.7 }
+			]
+	},
+	{
+		"id": "2",
+		"type": "Pastry",
+		"name": "Croissant",
+		"ppu": 1.05,
+		"batter":
+
+					[
+						{ "id": "1001", "type": "Classic Croissant Dough"  , "price": 0 },
+						{ "id": "1002", "type": "Almond Croissant Dough"  , "price": 0.4 },
+						{ "id": "1003", "type": "Chocolate Croissant Dough"  , "price": 0.4 },
+						{ "id": "1004", "type": "Savory Croissant Dough" , "price": 0.4  }
+					]
+			,
+		"topping":
+			[
+				{ "id": "5001", "type": "None" , "price": 0 },
+				{ "id": "5002", "type": "Glazed" , "price": 0.3 },
+				{ "id": "5003", "type": "Sugar" , "price": 0.3 },
+				{ "id": "5004", "type": "Butter" , "price": 0.9 },
+				{ "id": "5005", "type": "Chocolate with Sprinkles" , "price": 0.7 },
+				{ "id": "5006", "type": "Chocolate" , "price": 0.5 },
+				{ "id": "5007", "type": "Maple" , "price": 1.0 }
+			]
+	},
+	{
+		"id": "3",
+		"type": "Cake",
+		"name": "Sweet Martabak",
+		"ppu": 3.55,
+		"batter":
+
+					[
+						{ "id": "1001", "type": "Regular" , "price": 0 },
+						{ "id": "1002", "type": "Pandan" , "price": 0.4 },
+						{ "id": "1003", "type": "Red Velvet" , "price": 0.4 }
+					]
+			,
+		"topping":
+			[
+				{ "id": "5001", "type": "Chocolate" , "price": 0 },
+				{ "id": "5002", "type": "Cheese" , "price": 1.7 },
+				{ "id": "5003", "type": "Peanut" , "price": 1.2 },
+				{ "id": "5004", "type": "Combinations" , "price": 2.7 },
+				{ "id": "5005", "type": "Maple" , "price": 1.9 }
+			]
+	},
+		{
+		"id": "4",
+		"type": "Pizza",
+		"name": "Pizza",
+		"ppu": 5.05,
+		"batter":
+
+					[
+						{ "id": "1001", "type": "Regular" , "price": 0 },
+						{ "id": "1002", "type": "Crepes" , "price": 0.5 }
+					],
+		"topping":
+			[
+				{ "id": "5001", "type": "Sausage" , "price": 0 },
+				{ "id": "5002", "type": "Beef" , "price": 1.7 },
+				{ "id": "5003", "type": "Fish" , "price": 1.2 },
+				{ "id": "5004", "type": "Chicken" , "price": 1.5 }
+			]
+	}
+]
